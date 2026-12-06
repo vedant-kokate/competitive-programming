@@ -1,0 +1,7 @@
+# Editor and build leftovers
+.cph/
+.vscode/
+.DS_Store
+__pycache__/
+*.out
+*.class
