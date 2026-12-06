@@ -3,6 +3,8 @@
 My solutions from contests and practice on 14 platforms, from 2021 onwards: **over 330 problems**, almost all in Python.
 
 **Highlights**
+- **[CodeChef](https://www.codechef.com/users/vedant_k07):** 4★, highest rating 1901, across 36 rated contests. I also authored 17 problems and wrote 23 editorials for contests on CodeChef.
+- **[Codeforces](https://codeforces.com/profile/vedant.kokate):** Specialist, highest rating 1550
 - **Google Hash Code 2021:** 271st in India, with my team ([HashCode/2021](HashCode/2021))
 - **Google Foobar:** reached Level 5, the final level ([foobar](foobar))
 - **LeetCode:** contest rating 1,740, with 100+ problems here ([LeetCode](LeetCode))
