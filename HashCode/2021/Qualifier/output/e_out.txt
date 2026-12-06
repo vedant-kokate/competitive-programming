@@ -1,0 +1,1965 @@
+500
+0
+1
+eji-a 20
+1
+2
+a-b 15
+ejj-b 5
+499
+225
+dce-ejj 1
+bfa-ejj 1
+eje-ejj 1
+cbe-ejj 1
+bai-ejj 1
+ce-ejj 1
+ci-ejj 1
+cda-ejj 1
+cjg-ejj 1
+ehg-ejj 1
+eia-ejj 1
+djc-ejj 1
+efa-ejj 1
+eie-ejj 1
+ceg-ejj 1
+ebe-ejj 1
+eci-ejj 1
+dhg-ejj 1
+gc-ejj 1
+ji-ejj 1
+bde-ejj 1
+dje-ejj 1
+ja-ejj 1
+bhc-ejj 1
+deg-ejj 1
+ejg-ejj 1
+dca-ejj 1
+fe-ejj 1
+dgi-ejj 1
+cec-ejj 1
+dig-ejj 1
+big-ejj 1
+i-ejj 1
+ejc-ejj 1
+dea-ejj 1
+cji-ejj 1
+eca-ejj 1
+bdi-ejj 1
+cfa-ejj 1
+baa-ejj 1
+eag-ejj 1
+eai-ejj 1
+che-ejj 1
+cjc-ejj 1
+bea-ejj 1
+dfg-ejj 1
+cge-ejj 1
+bbe-ejj 1
+ee-ejj 1
+dde-ejj 1
+bei-ejj 1
+he-ejj 1
+cei-ejj 1
+chg-ejj 1
+ddc-ejj 1
+ebi-ejj 1
+bja-ejj 1
+bic-ejj 1
+cde-ejj 1
+dg-ejj 1
+eee-ejj 1
+eba-ejj 1
+dai-ejj 1
+fi-ejj 1
+dac-ejj 1
+dic-ejj 1
+dc-ejj 1
+ia-ejj 1
+cdc-ejj 1
+bii-ejj 1
+gi-ejj 1
+hc-ejj 1
+bjg-ejj 1
+cce-ejj 1
+ddg-ejj 1
+dda-ejj 1
+gg-ejj 1
+ccc-ejj 1
+dia-ejj 1
+dag-ejj 1
+die-ejj 1
+cae-ejj 1
+ecg-ejj 1
+cic-ejj 1
+a-ejj 1
+cfg-ejj 1
+hi-ejj 1
+bfg-ejj 1
+djg-ejj 1
+ebc-ejj 1
+eji-ejj 1
+daa-ejj 1
+caa-ejj 1
+cii-ejj 1
+ecc-ejj 1
+jg-ejj 1
+dfi-ejj 1
+cgi-ejj 1
+e-ejj 1
+be-ejj 1
+cha-ejj 1
+cja-ejj 1
+dei-ejj 1
+cgg-ejj 1
+egg-ejj 1
+cje-ejj 1
+dcg-ejj 1
+eig-ejj 1
+dci-ejj 1
+ehe-ejj 1
+beg-ejj 1
+efc-ejj 1
+eei-ejj 1
+dha-ejj 1
+bha-ejj 1
+bfc-ejj 1
+edc-ejj 1
+bee-ejj 1
+dee-ejj 1
+ede-ejj 1
+efe-ejj 1
+dja-ejj 1
+ehc-ejj 1
+bjc-ejj 1
+hg-ejj 1
+cfc-ejj 1
+bac-ejj 1
+cbg-ejj 1
+jc-ejj 1
+ccg-ejj 1
+ca-ejj 1
+egi-ejj 1
+fg-ejj 1
+ba-ejj 1
+bge-ejj 1
+ece-ejj 1
+ig-ejj 1
+bfi-ejj 1
+eii-ejj 1
+cc-ejj 1
+dbg-ejj 1
+je-ejj 1
+eha-ejj 1
+bfe-ejj 1
+eic-ejj 1
+bgc-ejj 1
+cie-ejj 1
+ege-ejj 1
+bgi-ejj 1
+ddi-ejj 1
+dii-ejj 1
+ebg-ejj 1
+bhg-ejj 1
+dji-ejj 1
+de-ejj 1
+cdi-ejj 1
+bgg-ejj 1
+cac-ejj 1
+ga-ejj 1
+eaa-ejj 1
+bbc-ejj 1
+bc-ejj 1
+eja-ejj 1
+bcc-ejj 1
+dae-ejj 1
+efi-ejj 1
+bi-ejj 1
+dfc-ejj 1
+ha-ejj 1
+eg-ejj 1
+cca-ejj 1
+egc-ejj 1
+edi-ejj 1
+bdc-ejj 1
+cfi-ejj 1
+bci-ejj 1
+cg-ejj 1
+ec-ejj 1
+bec-ejj 1
+dhc-ejj 1
+bdg-ejj 1
+fa-ejj 1
+bie-ejj 1
+ie-ejj 1
+bhe-ejj 1
+cdg-ejj 1
+edg-ejj 1
+fc-ejj 1
+eae-ejj 1
+bae-ejj 1
+dhe-ejj 1
+eda-ejj 1
+cig-ejj 1
+ic-ejj 1
+cbc-ejj 1
+g-ejj 1
+bba-ejj 1
+bda-ejj 1
+eeg-ejj 1
+cea-ejj 1
+bje-ejj 1
+eec-ejj 1
+eea-ejj 1
+bia-ejj 1
+bag-ejj 1
+ge-ejj 1
+di-ejj 1
+chc-ejj 1
+ehi-ejj 1
+eac-ejj 1
+bga-ejj 1
+dga-ejj 1
+bhi-ejj 1
+cgc-ejj 1
+dba-ejj 1
+dec-ejj 1
+dge-ejj 1
+bbg-ejj 1
+cci-ejj 1
+dhi-ejj 1
+cee-ejj 1
+chi-ejj 1
+cia-ejj 1
+dcc-ejj 1
+bcg-ejj 1
+2
+1
+b-c 20
+3
+2
+ejj-d 7
+c-d 14
+4
+1
+d-e 20
+5
+2
+ejj-f 7
+e-f 14
+6
+1
+f-g 20
+7
+2
+ejj-h 14
+g-h 7
+8
+1
+h-i 20
+9
+2
+i-j 18
+ejj-j 3
+10
+1
+j-ba 20
+11
+2
+ba-bb 10
+ejj-bb 10
+12
+1
+bb-bc 20
+13
+2
+ejj-bd 10
+bc-bd 10
+14
+1
+bd-be 20
+15
+2
+be-bf 14
+ejj-bf 7
+16
+1
+bf-bg 20
+17
+2
+bg-bh 14
+ejj-bh 7
+18
+1
+bh-bi 20
+19
+2
+ejj-bj 10
+bi-bj 10
+20
+1
+bj-ca 20
+21
+2
+ejj-cb 10
+ca-cb 10
+22
+1
+cb-cc 20
+23
+2
+cc-cd 10
+ejj-cd 10
+24
+1
+cd-ce 20
+25
+2
+ce-cf 7
+ejj-cf 14
+26
+1
+cf-cg 20
+27
+2
+cg-ch 10
+ejj-ch 10
+28
+1
+ch-ci 20
+29
+2
+ejj-cj 10
+ci-cj 10
+30
+1
+cj-da 20
+31
+2
+ejj-db 10
+da-db 10
+32
+1
+db-dc 20
+33
+2
+ejj-dd 4
+dc-dd 17
+34
+1
+dd-de 20
+35
+2
+de-df 15
+ejj-df 5
+36
+1
+df-dg 20
+37
+2
+dg-dh 14
+ejj-dh 7
+38
+1
+dh-di 20
+39
+2
+di-dj 14
+ejj-dj 7
+40
+1
+dj-ea 20
+41
+2
+ejj-eb 3
+ea-eb 18
+42
+1
+eb-ec 20
+43
+2
+ec-ed 16
+ejj-ed 4
+44
+1
+ed-ee 20
+45
+2
+ee-ef 15
+ejj-ef 5
+46
+1
+ef-eg 20
+47
+2
+eg-eh 4
+ejj-eh 16
+48
+1
+eh-ei 20
+49
+2
+ejj-ej 10
+ei-ej 10
+50
+1
+ej-fa 20
+51
+2
+fa-fb 16
+ejj-fb 4
+52
+1
+fb-fc 20
+53
+1
+fc-fd 20
+54
+1
+fd-fe 20
+55
+2
+ejj-ff 10
+fe-ff 10
+56
+1
+ff-fg 20
+57
+2
+ejj-fh 14
+fg-fh 7
+58
+1
+fh-fi 20
+59
+2
+ejj-fj 5
+fi-fj 15
+60
+1
+fj-ga 20
+61
+2
+ga-gb 10
+ejj-gb 10
+62
+1
+gb-gc 20
+63
+2
+ejj-gd 5
+gc-gd 15
+64
+1
+gd-ge 20
+65
+2
+ejj-gf 3
+ge-gf 18
+66
+1
+gf-gg 20
+67
+2
+gg-gh 16
+ejj-gh 4
+68
+1
+gh-gi 20
+69
+2
+ejj-gj 5
+gi-gj 15
+70
+1
+gj-ha 20
+71
+2
+ha-hb 16
+ejj-hb 4
+72
+1
+hb-hc 20
+73
+2
+hc-hd 10
+ejj-hd 10
+74
+1
+hd-he 20
+75
+2
+ejj-hf 5
+he-hf 15
+76
+1
+hf-hg 20
+77
+2
+hg-hh 14
+ejj-hh 7
+78
+1
+hh-hi 20
+79
+2
+ejj-hj 5
+hi-hj 15
+80
+1
+hj-ia 20
+81
+2
+ia-ib 15
+ejj-ib 5
+82
+1
+ib-ic 20
+83
+2
+ejj-id 7
+ic-id 14
+84
+1
+id-ie 20
+85
+2
+ie-if 14
+ejj-if 7
+86
+1
+if-ig 20
+87
+2
+ig-ih 15
+ejj-ih 5
+88
+1
+ih-ii 20
+89
+2
+ii-ij 10
+ejj-ij 10
+90
+1
+ij-ja 20
+91
+2
+ja-jb 15
+ejj-jb 5
+92
+1
+jb-jc 20
+93
+2
+ejj-jd 4
+jc-jd 17
+94
+1
+jd-je 20
+95
+2
+je-jf 16
+ejj-jf 4
+96
+1
+jf-jg 20
+97
+2
+ejj-jh 7
+jg-jh 14
+98
+1
+jh-ji 20
+99
+2
+ji-jj 18
+ejj-jj 3
+100
+1
+jj-baa 20
+101
+2
+ejj-bab 7
+baa-bab 14
+102
+1
+bab-bac 20
+103
+2
+ejj-bad 5
+bac-bad 15
+104
+1
+bad-bae 20
+105
+2
+ejj-baf 5
+bae-baf 15
+106
+1
+baf-bag 20
+107
+2
+bag-bah 14
+ejj-bah 7
+108
+1
+bah-bai 20
+109
+2
+bai-baj 15
+ejj-baj 5
+110
+1
+baj-bba 20
+111
+2
+bba-bbb 14
+ejj-bbb 7
+112
+1
+bbb-bbc 20
+113
+2
+ejj-bbd 4
+bbc-bbd 16
+114
+1
+bbd-bbe 20
+115
+2
+ejj-bbf 4
+bbe-bbf 16
+116
+1
+bbf-bbg 20
+117
+2
+bbg-bbh 14
+ejj-bbh 7
+118
+1
+bbh-bbi 20
+119
+2
+bbi-bbj 10
+ejj-bbj 10
+120
+1
+bbj-bca 20
+121
+2
+bca-bcb 10
+ejj-bcb 10
+122
+1
+bcb-bcc 20
+123
+2
+bcc-bcd 5
+ejj-bcd 15
+124
+1
+bcd-bce 20
+125
+2
+bce-bcf 14
+ejj-bcf 7
+126
+1
+bcf-bcg 20
+127
+2
+ejj-bch 7
+bcg-bch 14
+128
+1
+bch-bci 20
+129
+2
+bci-bcj 10
+ejj-bcj 10
+130
+1
+bcj-bda 20
+131
+2
+bda-bdb 14
+ejj-bdb 7
+132
+1
+bdb-bdc 20
+133
+2
+bdc-bdd 10
+ejj-bdd 10
+134
+1
+bdd-bde 20
+135
+2
+bde-bdf 15
+ejj-bdf 5
+136
+1
+bdf-bdg 20
+137
+2
+ejj-bdh 7
+bdg-bdh 14
+138
+1
+bdh-bdi 20
+139
+2
+bdi-bdj 15
+ejj-bdj 5
+140
+1
+bdj-bea 20
+141
+2
+bea-beb 14
+ejj-beb 7
+142
+1
+beb-bec 20
+143
+2
+bec-bed 14
+ejj-bed 7
+144
+1
+bed-bee 20
+145
+2
+bee-bef 14
+ejj-bef 7
+146
+1
+bef-beg 20
+147
+2
+ejj-beh 4
+beg-beh 16
+148
+1
+beh-bei 20
+149
+2
+ejj-bej 7
+bei-bej 14
+150
+1
+bej-bfa 20
+151
+2
+ejj-bfb 10
+bfa-bfb 10
+152
+1
+bfb-bfc 20
+153
+2
+bfc-bfd 14
+ejj-bfd 7
+154
+1
+bfd-bfe 20
+155
+2
+ejj-bff 7
+bfe-bff 14
+156
+1
+bff-bfg 20
+157
+2
+bfg-bfh 14
+ejj-bfh 7
+158
+1
+bfh-bfi 20
+159
+2
+ejj-bfj 4
+bfi-bfj 16
+160
+1
+bfj-bga 20
+161
+1
+bga-bgb 20
+162
+1
+bgb-bgc 20
+163
+2
+ejj-bgd 10
+bgc-bgd 10
+164
+1
+bgd-bge 20
+165
+2
+bge-bgf 14
+ejj-bgf 7
+166
+1
+bgf-bgg 20
+167
+2
+ejj-bgh 10
+bgg-bgh 10
+168
+1
+bgh-bgi 20
+169
+2
+ejj-bgj 3
+bgi-bgj 18
+170
+1
+bgj-bha 20
+171
+2
+ejj-bhb 4
+bha-bhb 16
+172
+1
+bhb-bhc 20
+173
+2
+bhc-bhd 19
+ejj-bhd 2
+174
+1
+bhd-bhe 20
+175
+2
+ejj-bhf 10
+bhe-bhf 10
+176
+1
+bhf-bhg 20
+177
+2
+ejj-bhh 10
+bhg-bhh 10
+178
+1
+bhh-bhi 20
+179
+2
+bhi-bhj 15
+ejj-bhj 5
+180
+1
+bhj-bia 20
+181
+2
+bia-bib 10
+ejj-bib 10
+182
+1
+bib-bic 20
+183
+2
+ejj-bid 7
+bic-bid 14
+184
+1
+bid-bie 20
+185
+2
+ejj-bif 10
+bie-bif 10
+186
+1
+bif-big 20
+187
+2
+ejj-bih 7
+big-bih 14
+188
+1
+bih-bii 20
+189
+2
+bii-bij 10
+ejj-bij 10
+190
+1
+bij-bja 20
+191
+2
+bja-bjb 14
+ejj-bjb 7
+192
+1
+bjb-bjc 20
+193
+2
+bjc-bjd 14
+ejj-bjd 7
+194
+1
+bjd-bje 20
+195
+2
+bje-bjf 19
+ejj-bjf 2
+196
+1
+bjf-bjg 20
+197
+2
+bjg-bjh 15
+ejj-bjh 5
+198
+1
+bjh-bji 20
+199
+2
+ejj-bjj 5
+bji-bjj 15
+200
+1
+bjj-caa 20
+201
+2
+caa-cab 18
+ejj-cab 3
+202
+1
+cab-cac 20
+203
+2
+cac-cad 10
+ejj-cad 10
+204
+1
+cad-cae 20
+205
+2
+cae-caf 10
+ejj-caf 10
+206
+1
+caf-cag 20
+207
+2
+ejj-cah 7
+cag-cah 14
+208
+1
+cah-cai 20
+209
+2
+cai-caj 10
+ejj-caj 10
+210
+1
+caj-cba 20
+211
+2
+ejj-cbb 5
+cba-cbb 15
+212
+1
+cbb-cbc 20
+213
+2
+cbc-cbd 15
+ejj-cbd 5
+214
+1
+cbd-cbe 20
+215
+2
+cbe-cbf 10
+ejj-cbf 10
+216
+1
+cbf-cbg 20
+217
+2
+cbg-cbh 10
+ejj-cbh 10
+218
+1
+cbh-cbi 20
+219
+2
+ejj-cbj 5
+cbi-cbj 15
+220
+1
+cbj-cca 20
+221
+2
+cca-ccb 15
+ejj-ccb 5
+222
+1
+ccb-ccc 20
+223
+2
+ejj-ccd 5
+ccc-ccd 15
+224
+1
+ccd-cce 20
+225
+2
+cce-ccf 15
+ejj-ccf 5
+226
+1
+ccf-ccg 20
+227
+2
+ejj-cch 4
+ccg-cch 17
+228
+1
+cch-cci 20
+229
+2
+cci-ccj 10
+ejj-ccj 10
+230
+1
+ccj-cda 20
+231
+2
+ejj-cdb 10
+cda-cdb 10
+232
+1
+cdb-cdc 20
+233
+2
+ejj-cdd 7
+cdc-cdd 14
+234
+1
+cdd-cde 20
+235
+2
+ejj-cdf 3
+cde-cdf 18
+236
+1
+cdf-cdg 20
+237
+2
+ejj-cdh 7
+cdg-cdh 14
+238
+1
+cdh-cdi 20
+239
+2
+cdi-cdj 7
+ejj-cdj 14
+240
+1
+cdj-cea 20
+241
+2
+cea-ceb 10
+ejj-ceb 10
+242
+1
+ceb-cec 20
+243
+2
+ejj-ced 4
+cec-ced 16
+244
+1
+ced-cee 20
+245
+2
+ejj-cef 5
+cee-cef 15
+246
+1
+cef-ceg 20
+247
+2
+ceg-ceh 16
+ejj-ceh 4
+248
+1
+ceh-cei 20
+249
+1
+cei-cej 20
+250
+1
+cej-cfa 20
+251
+2
+cfa-cfb 15
+ejj-cfb 5
+252
+1
+cfb-cfc 20
+253
+2
+ejj-cfd 14
+cfc-cfd 7
+254
+1
+cfd-cfe 20
+255
+2
+ejj-cff 7
+cfe-cff 14
+256
+1
+cff-cfg 20
+257
+2
+cfg-cfh 15
+ejj-cfh 5
+258
+1
+cfh-cfi 20
+259
+2
+ejj-cfj 10
+cfi-cfj 10
+260
+1
+cfj-cga 20
+261
+2
+ejj-cgb 5
+cga-cgb 15
+262
+1
+cgb-cgc 20
+263
+2
+ejj-cgd 10
+cgc-cgd 10
+264
+1
+cgd-cge 20
+265
+2
+ejj-cgf 4
+cge-cgf 17
+266
+1
+cgf-cgg 20
+267
+2
+ejj-cgh 7
+cgg-cgh 14
+268
+1
+cgh-cgi 20
+269
+1
+cgi-cgj 20
+270
+1
+cgj-cha 20
+271
+2
+cha-chb 10
+ejj-chb 10
+272
+1
+chb-chc 20
+273
+2
+chc-chd 14
+ejj-chd 7
+274
+1
+chd-che 20
+275
+2
+che-chf 10
+ejj-chf 10
+276
+1
+chf-chg 20
+277
+2
+chg-chh 17
+ejj-chh 4
+278
+1
+chh-chi 20
+279
+2
+ejj-chj 7
+chi-chj 14
+280
+1
+chj-cia 20
+281
+2
+ejj-cib 3
+cia-cib 18
+282
+1
+cib-cic 20
+283
+2
+cic-cid 19
+ejj-cid 2
+284
+1
+cid-cie 20
+285
+2
+cie-cif 17
+ejj-cif 4
+286
+1
+cif-cig 20
+287
+2
+cig-cih 16
+ejj-cih 4
+288
+1
+cih-cii 20
+289
+1
+cii-cij 20
+290
+1
+cij-cja 20
+291
+2
+cja-cjb 14
+ejj-cjb 7
+292
+1
+cjb-cjc 20
+293
+2
+ejj-cjd 7
+cjc-cjd 14
+294
+1
+cjd-cje 20
+295
+2
+cje-cjf 14
+ejj-cjf 7
+296
+1
+cjf-cjg 20
+297
+2
+ejj-cjh 10
+cjg-cjh 10
+298
+1
+cjh-cji 20
+299
+2
+ejj-cjj 7
+cji-cjj 14
+300
+1
+cjj-daa 20
+301
+2
+ejj-dab 4
+daa-dab 17
+302
+1
+dab-dac 20
+303
+2
+dac-dad 10
+ejj-dad 10
+304
+1
+dad-dae 20
+305
+2
+dae-daf 17
+ejj-daf 4
+306
+1
+daf-dag 20
+307
+2
+ejj-dah 10
+dag-dah 10
+308
+1
+dah-dai 20
+309
+2
+dai-daj 15
+ejj-daj 5
+310
+1
+daj-dba 20
+311
+2
+dba-dbb 14
+ejj-dbb 7
+312
+1
+dbb-dbc 20
+313
+2
+dbc-dbd 15
+ejj-dbd 5
+314
+1
+dbd-dbe 20
+315
+2
+dbe-dbf 16
+ejj-dbf 4
+316
+1
+dbf-dbg 20
+317
+2
+dbg-dbh 14
+ejj-dbh 7
+318
+1
+dbh-dbi 20
+319
+2
+dbi-dbj 18
+ejj-dbj 3
+320
+1
+dbj-dca 20
+321
+2
+ejj-dcb 10
+dca-dcb 10
+322
+1
+dcb-dcc 20
+323
+2
+ejj-dcd 7
+dcc-dcd 14
+324
+1
+dcd-dce 20
+325
+2
+dce-dcf 18
+ejj-dcf 3
+326
+1
+dcf-dcg 20
+327
+2
+ejj-dch 7
+dcg-dch 14
+328
+1
+dch-dci 20
+329
+2
+dci-dcj 14
+ejj-dcj 7
+330
+1
+dcj-dda 20
+331
+2
+ejj-ddb 7
+dda-ddb 14
+332
+1
+ddb-ddc 20
+333
+2
+ddc-ddd 19
+ejj-ddd 2
+334
+1
+ddd-dde 20
+335
+2
+ejj-ddf 10
+dde-ddf 10
+336
+1
+ddf-ddg 20
+337
+2
+ddg-ddh 18
+ejj-ddh 3
+338
+1
+ddh-ddi 20
+339
+2
+ddi-ddj 14
+ejj-ddj 7
+340
+1
+ddj-dea 20
+341
+2
+dea-deb 10
+ejj-deb 10
+342
+1
+deb-dec 20
+343
+2
+ejj-ded 7
+dec-ded 14
+344
+1
+ded-dee 20
+345
+2
+dee-def 10
+ejj-def 10
+346
+1
+def-deg 20
+347
+2
+ejj-deh 4
+deg-deh 17
+348
+1
+deh-dei 20
+349
+2
+dei-dej 15
+ejj-dej 5
+350
+1
+dej-dfa 20
+351
+1
+dfa-dfb 20
+352
+1
+dfb-dfc 20
+353
+2
+ejj-dfd 7
+dfc-dfd 14
+354
+1
+dfd-dfe 20
+355
+2
+dfe-dff 15
+ejj-dff 5
+356
+1
+dff-dfg 20
+357
+2
+dfg-dfh 14
+ejj-dfh 7
+358
+1
+dfh-dfi 20
+359
+2
+ejj-dfj 7
+dfi-dfj 14
+360
+1
+dfj-dga 20
+361
+2
+ejj-dgb 7
+dga-dgb 14
+362
+1
+dgb-dgc 20
+363
+2
+ejj-dgd 5
+dgc-dgd 15
+364
+1
+dgd-dge 20
+365
+2
+dge-dgf 15
+ejj-dgf 5
+366
+1
+dgf-dgg 20
+367
+2
+dgg-dgh 17
+ejj-dgh 4
+368
+1
+dgh-dgi 20
+369
+2
+ejj-dgj 5
+dgi-dgj 15
+370
+1
+dgj-dha 20
+371
+2
+dha-dhb 18
+ejj-dhb 3
+372
+1
+dhb-dhc 20
+373
+2
+dhc-dhd 14
+ejj-dhd 7
+374
+1
+dhd-dhe 20
+375
+2
+dhe-dhf 14
+ejj-dhf 7
+376
+1
+dhf-dhg 20
+377
+2
+ejj-dhh 4
+dhg-dhh 16
+378
+1
+dhh-dhi 20
+379
+2
+ejj-dhj 3
+dhi-dhj 18
+380
+1
+dhj-dia 20
+381
+2
+dia-dib 18
+ejj-dib 2
+382
+1
+dib-dic 20
+383
+2
+dic-did 14
+ejj-did 7
+384
+1
+did-die 20
+385
+2
+die-dif 18
+ejj-dif 2
+386
+1
+dif-dig 20
+387
+2
+dig-dih 14
+ejj-dih 7
+388
+1
+dih-dii 20
+389
+2
+dii-dij 17
+ejj-dij 4
+390
+1
+dij-dja 20
+391
+2
+ejj-djb 7
+dja-djb 14
+392
+1
+djb-djc 20
+393
+2
+djc-djd 10
+ejj-djd 10
+394
+1
+djd-dje 20
+395
+1
+dje-djf 20
+396
+1
+djf-djg 20
+397
+2
+ejj-djh 7
+djg-djh 14
+398
+1
+djh-dji 20
+399
+2
+ejj-djj 5
+dji-djj 15
+400
+1
+djj-eaa 20
+401
+2
+ejj-eab 4
+eaa-eab 17
+402
+1
+eab-eac 20
+403
+2
+ejj-ead 5
+eac-ead 15
+404
+1
+ead-eae 20
+405
+2
+eae-eaf 10
+ejj-eaf 10
+406
+1
+eaf-eag 20
+407
+2
+ejj-eah 4
+eag-eah 17
+408
+1
+eah-eai 20
+409
+2
+ejj-eaj 10
+eai-eaj 10
+410
+1
+eaj-eba 20
+411
+2
+ejj-ebb 4
+eba-ebb 17
+412
+1
+ebb-ebc 20
+413
+2
+ejj-ebd 5
+ebc-ebd 15
+414
+1
+ebd-ebe 20
+415
+2
+ejj-ebf 5
+ebe-ebf 15
+416
+1
+ebf-ebg 20
+417
+2
+ejj-ebh 7
+ebg-ebh 14
+418
+1
+ebh-ebi 20
+419
+2
+ebi-ebj 17
+ejj-ebj 4
+420
+1
+ebj-eca 20
+421
+2
+ejj-ecb 7
+eca-ecb 14
+422
+1
+ecb-ecc 20
+423
+2
+ejj-ecd 7
+ecc-ecd 14
+424
+1
+ecd-ece 20
+425
+2
+ejj-ecf 5
+ece-ecf 15
+426
+1
+ecf-ecg 20
+427
+2
+ejj-ech 4
+ecg-ech 16
+428
+1
+ech-eci 20
+429
+2
+ejj-ecj 7
+eci-ecj 14
+430
+1
+ecj-eda 20
+431
+2
+eda-edb 14
+ejj-edb 7
+432
+1
+edb-edc 20
+433
+2
+ejj-edd 10
+edc-edd 10
+434
+1
+edd-ede 20
+435
+2
+ede-edf 14
+ejj-edf 7
+436
+1
+edf-edg 20
+437
+2
+edg-edh 14
+ejj-edh 7
+438
+1
+edh-edi 20
+439
+2
+edi-edj 15
+ejj-edj 5
+440
+1
+edj-eea 20
+441
+2
+ejj-eeb 7
+eea-eeb 14
+442
+1
+eeb-eec 20
+443
+2
+ejj-eed 7
+eec-eed 14
+444
+1
+eed-eee 20
+445
+2
+ejj-eef 5
+eee-eef 15
+446
+1
+eef-eeg 20
+447
+2
+eeg-eeh 15
+ejj-eeh 5
+448
+1
+eeh-eei 20
+449
+1
+eei-eej 20
+450
+1
+eej-efa 20
+451
+2
+ejj-efb 5
+efa-efb 15
+452
+1
+efb-efc 20
+453
+2
+ejj-efd 14
+efc-efd 7
+454
+1
+efd-efe 20
+455
+2
+ejj-eff 7
+efe-eff 14
+456
+1
+eff-efg 20
+457
+2
+efg-efh 10
+ejj-efh 10
+458
+1
+efh-efi 20
+459
+2
+efi-efj 16
+ejj-efj 4
+460
+1
+efj-ega 20
+461
+2
+ejj-egb 4
+ega-egb 16
+462
+1
+egb-egc 20
+463
+2
+ejj-egd 10
+egc-egd 10
+464
+1
+egd-ege 20
+465
+2
+ejj-egf 7
+ege-egf 14
+466
+1
+egf-egg 20
+467
+2
+egg-egh 5
+ejj-egh 15
+468
+1
+egh-egi 20
+469
+2
+ejj-egj 5
+egi-egj 15
+470
+1
+egj-eha 20
+471
+2
+ejj-ehb 7
+eha-ehb 14
+472
+1
+ehb-ehc 20
+473
+2
+ehc-ehd 15
+ejj-ehd 5
+474
+1
+ehd-ehe 20
+475
+2
+ehe-ehf 16
+ejj-ehf 4
+476
+1
+ehf-ehg 20
+477
+2
+ejj-ehh 4
+ehg-ehh 16
+478
+1
+ehh-ehi 20
+479
+2
+ehi-ehj 10
+ejj-ehj 10
+480
+1
+ehj-eia 20
+481
+2
+eia-eib 16
+ejj-eib 4
+482
+1
+eib-eic 20
+483
+2
+eic-eid 15
+ejj-eid 5
+484
+1
+eid-eie 20
+485
+2
+eie-eif 10
+ejj-eif 10
+486
+1
+eif-eig 20
+487
+1
+eig-eih 20
+488
+1
+eih-eii 20
+489
+2
+ejj-eij 10
+eii-eij 10
+490
+1
+eij-eja 20
+491
+2
+eja-ejb 14
+ejj-ejb 7
+492
+1
+ejb-ejc 20
+493
+2
+ejj-ejd 7
+ejc-ejd 14
+494
+1
+ejd-eje 20
+495
+2
+eje-ejf 15
+ejj-ejf 5
+496
+1
+ejf-ejg 20
+497
+2
+ejg-ejh 15
+ejj-ejh 5
+498
+1
+ejh-eji 20
