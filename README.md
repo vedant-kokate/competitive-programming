@@ -1,6 +1,6 @@
 # Competitive programming
 
-My solutions from contests and practice on 14 platforms, from 2021 onwards: **over 330 problems**, almost all in Python.
+My solutions from contests and practice on 14 platforms, mostly from my college years: **over 330 problems**, almost all in Python.
 
 **Highlights**
 - **[CodeChef](https://www.codechef.com/users/vedant_k07):** 4★, highest rating 1901, across 36 rated contests. I also authored 17 problems and wrote 23 editorials for contests on CodeChef.
